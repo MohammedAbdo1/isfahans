@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.cursor/
+.qodo/
+node_modules/
+.vscode/
+*.local
+.serve*

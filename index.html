@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إصفهان | حلويات فاخرة · مسقط</title>
+<meta name="description" id="meta-description" content="إصفهان — حلويات وكيكات فاخرة في مسقط. حرفية فارسية بضيافة عُمانية: كيك مناسبات، بقلاوة، زهور، وهدايا مع توصيل سريع."/>
+<meta name="keywords" id="meta-keywords" content="إصفهان, حلويات مسقط, كيك فاخر, كيك زفاف عمان, بقلاوة, زهور مسقط, هدايا فاخرة, توصيل حلويات, Isfahan sweets, Muscat cakes"/>
+<meta name="author" content="إصفهان | إعداد م/ محمد عبده"/>
+<meta name="robots" content="index, follow"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="ar_OM"/>
+<meta property="og:title" id="meta-og-title" content="إصفهان | حلويات فاخرة · مسقط"/>
+<meta property="og:description" id="meta-og-description" content="إصفهان — حلويات وكيكات فاخرة في مسقط. حرفية فارسية بضيافة عُمانية: كيك مناسبات، بقلاوة، زهور، وهدايا مع توصيل سريع."/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" id="meta-twitter-title" content="إصفهان | حلويات فاخرة · مسقط"/>
+<meta name="twitter:description" id="meta-twitter-description" content="إصفهان — حلويات وكيكات فاخرة في مسقط. حرفية فارسية بضيافة عُمانية: كيك مناسبات، بقلاوة، زهور، وهدايا مع توصيل سريع."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script src="js/tailwind-config.js"></script>
+<script src="js/images.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/design-wizard.js"></script>
+<script src="js/reviews.js"></script>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-white overflow-x-hidden">
+
+<!-- 1. Header -->
+<header class="site-header" id="site-header">
+<nav class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-4 flex justify-between items-center gap-3 lg:gap-6">
+<div class="flex items-center gap-6 lg:gap-10 min-w-0">
+<a class="flex items-center shrink-0" href="#top" data-i18n-aria="nav.logo">
+<img alt="إصفهان" class="logo-img h-11 w-auto object-contain" data-img="logo" src="images/logo.png"/>
+</a>
+<div class="hidden md:flex items-center gap-6 lg:gap-7">
+<a class="nav-link is-active text-sm font-semibold pb-1" href="#cakes" data-i18n="nav.cakes">كيك</a>
+<a class="nav-link text-sm font-medium pb-1" href="#sweets" data-i18n="nav.sweets">حلويات</a>
+<a class="nav-link text-sm font-medium pb-1" href="#flowers" data-i18n="nav.flowers">زهور</a>
+<div class="nav-dd" id="shop-dd">
+<button type="button" class="nav-link nav-dd-trigger text-sm font-medium pb-1" id="shop-toggle" aria-expanded="false" aria-haspopup="true">
+<span data-i18n="nav.shop">تسوق</span>
+<span class="material-symbols-outlined text-base opacity-80">expand_more</span>
+</button>
+<div class="nav-dd-panel nav-dd-shop" id="shop-panel" hidden>
+<div class="nav-dd-shop-grid">
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.vintage">كيكات فينتاج</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.sweets">حلويات</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.lotus">كيكة اللوتس</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.flowers">زهور</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.cream">كريم باف</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.chocolate">شوكولاتة</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.combo">عروض كومبو</span></a>
+<a href="#categories" class="nav-dd-cat"><span data-i18n="cat.gifts">كيك وزهور</span></a>
+</div>
+<a href="#categories" class="nav-dd-viewall"><span data-i18n="cat.viewAll">عرض الكل</span> <span class="material-symbols-outlined flip-icon text-sm">chevron_right</span></a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 sm:gap-3 shrink-0">
+<button type="button" class="nav-search-field hidden lg:flex" id="nav-search-field" data-i18n-aria="nav.search" aria-label="بحث">
+<span class="material-symbols-outlined text-[1.25rem]" aria-hidden="true">search</span>
+<span class="nav-search-live" aria-hidden="true">
+<span class="nav-search-prefix" id="nav-search-prefix" data-i18n="search.prefix">ابحث عن</span>
+<span class="nav-search-typed" id="nav-search-typed"></span>
+<span class="nav-search-caret"></span>
+</span>
+</button>
+<button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language">EN</button>
+<button type="button" class="nav-action lg:hidden material-symbols-outlined p-2 rounded-full hover:bg-white/10 transition-colors" id="search-toggle" data-i18n-aria="nav.search" aria-label="بحث">search</button>
+<div class="nav-dd cart-anchor" id="account-dd">
+<button type="button" class="nav-action material-symbols-outlined p-2 rounded-full hover:bg-white/10 transition-colors hidden lg:inline-flex" id="account-toggle" data-i18n-aria="nav.account" aria-label="الحساب" aria-expanded="false" aria-haspopup="true">person</button>
+<div class="nav-dd-panel nav-dd-account" id="account-panel" hidden>
+<p class="nav-dd-account-title" data-i18n="account.welcome">مرحباً بك</p>
+<button type="button" class="nav-dd-account-btn is-primary" data-i18n="account.login">تسجيل الدخول</button>
+<button type="button" class="nav-dd-account-btn" data-i18n="account.register">إنشاء حساب</button>
+<a href="#cakes" class="nav-dd-account-link" data-i18n="account.orders">طلباتي</a>
+</div>
+</div>
+<div class="cart-anchor">
+<button type="button" class="nav-action relative p-2 rounded-full hover:bg-white/10 transition-colors hidden lg:inline-flex" id="cart-toggle" data-i18n-aria="nav.cart" aria-label="سلة التسوق" aria-expanded="false" aria-haspopup="true">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="bag-count absolute top-0.5 inset-inline-end-0.5 text-[9px] w-4 h-4 flex items-center justify-center rounded-full font-bold is-empty">0</span>
+</button>
+<div class="cart-dropdown" id="cart-dropdown" hidden>
+<p class="cart-dd-title" data-i18n="cart.title">سلتك</p>
+<div class="cart-dd-empty">
+<span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+<p data-i18n="cart.empty">سلتك فارغة حالياً</p>
+<span data-i18n="cart.emptyHint">اكتشفي أحدث روائعنا وأضيفيها هنا</span>
+</div>
+<ul class="cart-dd-list" hidden></ul>
+<div class="cart-dd-foot" hidden>
+<div class="cart-dd-sub">
+<span data-i18n="cart.subtotal">المجموع الفرعي</span>
+<strong data-cart-subtotal>0.000 ر.ع</strong>
+</div>
+<button type="button" class="cart-dd-checkout" data-i18n="cart.checkout">إتمام الطلب</button>
+</div>
+</div>
+</div>
+<button type="button" class="nav-action md:hidden material-symbols-outlined p-2 rounded-full" onclick="toggleMenu()" data-i18n-aria="nav.menu" aria-label="القائمة" id="menu-btn">menu</button>
+</div>
+</nav>
+</header>
+
+<!-- Mobile drawer -->
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+<div class="mobile-drawer-backdrop" onclick="toggleMenu()"></div>
+<aside class="mobile-drawer-panel flex flex-col gap-8">
+<div class="flex items-center justify-between">
+<img alt="إصفهان" class="h-10 w-auto" data-img="logo" src="images/logo.png"/>
+<button type="button" class="material-symbols-outlined text-primary p-2" onclick="toggleMenu()" data-i18n-aria="nav.close" aria-label="إغلاق">close</button>
+</div>
+<nav class="flex flex-col gap-5 text-lg font-medium text-on-surface">
+<a href="#cakes" onclick="toggleMenu()" data-i18n="nav.cakes">كيك</a>
+<a href="#sweets" onclick="toggleMenu()" data-i18n="nav.sweets">حلويات</a>
+<a href="#flowers" onclick="toggleMenu()" data-i18n="nav.flowers">زهور</a>
+<a href="#categories" onclick="toggleMenu()" data-i18n="nav.shop">تسوق</a>
+<a href="#design" onclick="toggleMenu()" data-i18n="nav.design">صمم كيكتك</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/50 flex flex-col gap-3">
+<button type="button" class="drawer-account-btn" onclick="toggleMenu()" data-i18n="account.login">تسجيل الدخول</button>
+<a href="#cakes" onclick="toggleMenu()" class="text-sm text-on-surface-variant" data-i18n="account.orders">طلباتي</a>
+</div>
+</aside>
+</div>
+
+<!-- 2. Hero -->
+<section class="hero" id="top">
+<div class="hero-media" data-img-bg="hero" role="img" data-i18n-aria="hero.mediaAria" aria-label="كيكة مناسبات فاخرة من إصفهان" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcRv-zIihHL4iLAt28KWh9JfQTmT0hZsJO5oMje0N8iKsGjII5zRR78enboqfmOpBuE1PoUNtXjD8esIF11xiwylX1t-5jyg7tv3D2zGTxUAAdHGDzDoPJQKn8OKcfuU5FyaOU_wwbC_B2Yy-CTTW-5zPUpeNCvjKWzTy6aSJMmGHXp6v-czzII-YWmGuCk4_lXMuXYEp3gi5mnpfR8sHj8kf2lHN7V9DD3PSHXqE7-Z6_an2gWWXtWQ')"></div>
+<div class="hero-vignette" aria-hidden="true"></div>
+<div class="hero-stage absolute inset-0 flex items-center">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="hero-content max-w-xl text-white">
+<p class="hero-brand" data-i18n="hero.brand">إصفهان</p>
+<h1 class="hero-title" data-i18n="hero.title">نكهات رائعة للحظاتك الخاصة</h1>
+<p class="hero-lead" data-i18n="hero.lead">حرفية فارسية عريقة، ممزوجة بضيافة عُمانية — في كل كيكة، هدية، وباقة زهور.</p>
+<div class="hero-cta flex flex-wrap gap-3 md:gap-4">
+<a href="#cakes" class="btn-primary">
+<span data-i18n="hero.shop">تسوق الآن</span> <span class="material-symbols-outlined flip-icon text-lg">arrow_forward</span>
+</a>
+<a href="#design" class="btn-ghost" data-i18n="hero.design">صمم كيكتك</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3. Trust Bar -->
+<section class="trust-bar">
+<div class="trust-inner max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="trust-item">
+<span class="material-symbols-outlined trust-icon" aria-hidden="true">schedule</span>
+<div class="trust-copy">
+<p class="trust-title" data-i18n="trust.delivery">توصيل خلال 30 دقيقة</p>
+<p class="trust-sub" data-i18n="trust.deliverySub">مسقط · السيب · الخوض</p>
+</div>
+</div>
+<div class="trust-item">
+<span class="material-symbols-outlined trust-icon" aria-hidden="true">verified_user</span>
+<div class="trust-copy">
+<p class="trust-title" data-i18n="trust.pay">دفع آمن ومشفّر</p>
+<p class="trust-sub" data-i18n="trust.paySub">بطاقات · مدى · محافظ رقمية</p>
+</div>
+</div>
+<div class="trust-item">
+<span class="material-symbols-outlined trust-icon" aria-hidden="true">workspace_premium</span>
+<div class="trust-copy">
+<p class="trust-title" data-i18n="trust.craft">مكونات حرفية مختارة</p>
+<p class="trust-sub" data-i18n="trust.craftSub">زعفران · ورد · فستق حلبي</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 4. Shop by Category (official Isfahan departments) -->
+<section class="section-y occasions-section" id="categories">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-8 md:mb-12 gap-4">
+<div class="space-y-2">
+<p class="section-eyebrow" data-i18n="cat.eyebrow">من متجر إصفهان</p>
+<h2 class="section-title" data-i18n="cat.title">تسوق حسب الفئة</h2>
+</div>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 hover:underline shrink-0" href="#"><span data-i18n="cat.viewAll">عرض الكل</span> <span class="material-symbols-outlined flip-icon text-sm">chevron_right</span></a>
+</div>
+</div>
+<div class="categories-carousel reveal">
+<button type="button" class="cat-nav cat-nav-prev" id="cat-prev" data-i18n-aria="cat.prev" aria-label="السابق">
+<span class="material-symbols-outlined flip-icon">chevron_right</span>
+</button>
+<button type="button" class="cat-nav cat-nav-next" id="cat-next" data-i18n-aria="cat.next" aria-label="التالي">
+<span class="material-symbols-outlined flip-icon">chevron_left</span>
+</button>
+<div class="occasions-rail scrollbar-hide" id="categories-rail" role="list">
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.vintage">
+<div class="occasion-ring"><img alt="كيكات فينتاج" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.vintage" data-img="categories.vintageCakes" src="images/sparkling-peach-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.vintage">كيكات فينتاج</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.sweets">
+<div class="occasion-ring"><img alt="حلويات" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.sweets" data-img="categories.sweets" src="images/baklawa-mix-image-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.sweets">حلويات</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.ribbon">
+<div class="occasion-ring"><img alt="كيكات الشريط" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.ribbon" data-img="categories.ribbonCakes" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.ribbon">كيكات الشريط</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.partyAddons">
+<div class="occasion-ring"><img alt="إضافات الحفلات" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.partyAddons" data-img="categories.partyAddons" src="images/sweet-celebration-pack-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.partyAddons">إضافات الحفلات</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.lotus">
+<div class="occasion-ring"><img alt="كيكة اللوتس" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.lotus" data-img="categories.lotusCake" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.lotus">كيكة اللوتس</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.guavaIce">
+<div class="occasion-ring"><img alt="آيس كريم الجوافة" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.guavaIce" data-img="categories.guavaIcecream" src="images/cream-puff-01-600x600.webp"/></div>
+<p class="occasion-label" data-i18n="cat.guavaIce">آيس كريم الجوافة</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.iceCream">
+<div class="occasion-ring"><img alt="آيس كريم إصفهان" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.iceCream" data-img="categories.iceCream" src="images/cream-puff-01-600x600.webp"/></div>
+<p class="occasion-label" data-i18n="cat.iceCream">آيس كريم إصفهان</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.football">
+<div class="occasion-ring"><img alt="كيكات كرة القدم" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.football" data-img="categories.footballCakes" src="images/golden-treat-combo-600x600.webp"/></div>
+<p class="occasion-label" data-i18n="cat.football">كيكات كرة القدم</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.flowers">
+<div class="occasion-ring"><img alt="زهور" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.flowers" data-img="categories.flowers" src="images/elite-red-roses-gift-bouquet-2-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.flowers">زهور</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.eggless">
+<div class="occasion-ring"><img alt="كيك بدون بيض" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.eggless" data-img="categories.egglessCakes" src="images/sparkling-peach-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.eggless">كيك بدون بيض</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.delight">
+<div class="occasion-ring"><img alt="ديلايت — عرض خاص" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.delight" data-img="categories.delight" src="images/special-mxied-box-600x600.webp"/></div>
+<p class="occasion-label" data-i18n="cat.delight">ديلايت</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.cupcake">
+<div class="occasion-ring"><img alt="كب كيك — عرض خاص" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.cupcake" data-img="categories.cupCake" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.cupcake">كب كيك</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.cream">
+<div class="occasion-ring"><img alt="كريم باف" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.cream" data-img="categories.creamPuff" src="images/cream-puff-01-600x600.webp"/></div>
+<p class="occasion-label" data-i18n="cat.cream">كريم باف</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.combo">
+<div class="occasion-ring"><img alt="عروض كومبو" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.combo" data-img="categories.comboOffers" src="images/golden-treat-combo-600x600.webp"/></div>
+<p class="occasion-label" data-i18n="cat.combo">عروض كومبو</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.chocolate">
+<div class="occasion-ring"><img alt="كيكات الشوكولاتة" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.chocolate" data-img="categories.chocolateCakes" src="images/baklawa-mix-image-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.chocolate">شوكولاتة</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.gifts">
+<div class="occasion-ring"><img alt="هدايا كيك وزهور" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.gifts" data-img="categories.cakeFlowerGifts" src="images/pink-blossom-mothers-day-bouquet-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.gifts">كيك وزهور</p>
+</a>
+<a href="#" class="occasion-item group" role="listitem" data-i18n-title="cat.butterfly">
+<div class="occasion-ring"><img alt="كيكات الفراشة" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-i18n-alt="cat.butterfly" data-img="categories.butterflyCakes" src="images/sparkling-peach-600x600.png.webp"/></div>
+<p class="occasion-label" data-i18n="cat.butterfly">كيكات الفراشة</p>
+</a>
+</div>
+</div>
+</section>
+
+<!-- 5. Latest Masterpieces -->
+<section class="section-y bg-white" id="cakes">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-12 gap-4">
+<div class="space-y-2">
+<p class="section-eyebrow" data-i18n="cakes.eyebrow">من الفرن اليوم</p>
+<h2 class="section-title" data-i18n="cakes.title">أحدث روائعنا</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+<article class="product-card group" data-product-id="rose">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-i18n-alt="p.rose.name" data-img="products.pistachioLemon" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp"/>
+<span class="absolute top-3 inset-inline-end-3 bg-secondary text-white badge-pill" data-i18n="badge.new">جديد</span>
+</div>
+<div class="p-5 space-y-3">
+<h3 class="font-display text-xl font-bold" data-i18n="p.rose.name">كيكة الورد والزعفران</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed line-clamp-2" data-i18n="p.rose.desc">طبقات خفيفة بماء الورد والزعفران الإيراني الفاخر.</p>
+<div class="flex justify-between items-center pt-1">
+<span class="text-primary font-bold" data-price="14.500">14.500 ر.ع</span>
+<button type="button" class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-primary-container transition-all" data-add-product="rose" data-i18n-aria="add.cart" aria-label="أضف للسلة">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<article class="product-card group" data-product-id="cream">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-i18n-alt="p.cream.name" data-img="products.seasonalTart" src="images/cream-puff-01-600x600.webp"/>
+</div>
+<div class="p-5 space-y-3">
+<h3 class="font-display text-xl font-bold" data-i18n="p.cream.name">كرات الكريمة الطازجة</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed line-clamp-2" data-i18n="p.cream.desc">عجينة هشة محشوة بكريمة الفانيليا البلجيكية.</p>
+<div class="flex justify-between items-center pt-1">
+<span class="text-primary font-bold" data-price="9.000">9.000 ر.ع</span>
+<button type="button" class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-primary-container transition-all" data-add-product="cream" data-i18n-aria="add.cart" aria-label="أضف للسلة">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<article class="product-card group" data-product-id="baklava">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-i18n-alt="p.baklava.name" data-img="products.roseMacaron" src="images/baklawa-mix-image-600x600.png.webp"/>
+<span class="absolute top-3 inset-inline-end-3 bg-primary text-white badge-pill" data-i18n="badge.best">الأكثر طلباً</span>
+</div>
+<div class="p-5 space-y-3">
+<h3 class="font-display text-xl font-bold" data-i18n="p.baklava.name">تشكيلة البقلاوة الملكية</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed line-clamp-2" data-i18n="p.baklava.desc">فستق حلبي وعسل نقي في رقائق الذهب المقرمشة.</p>
+<div class="flex justify-between items-center pt-1">
+<span class="text-primary font-bold" data-price="12.500">12.500 ر.ع</span>
+<button type="button" class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-primary-container transition-all" data-add-product="baklava" data-i18n-aria="add.cart" aria-label="أضف للسلة">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<article class="product-card group" data-product-id="peach">
+<div class="aspect-square relative overflow-hidden bg-surface-container-low">
+<img alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-i18n-alt="p.peach.name" data-img="products.hazelnutChocolate" src="images/sparkling-peach-600x600.png.webp"/>
+</div>
+<div class="p-5 space-y-3">
+<h3 class="font-display text-xl font-bold" data-i18n="p.peach.name">كيكة الخوخ المتلألئة</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed line-clamp-2" data-i18n="p.peach.desc">تصميم أنيق للمناسبات الخاصة بطبقات الفاكهة الطازجة.</p>
+<div class="flex justify-between items-center pt-1">
+<span class="text-primary font-bold" data-price="16.000">16.000 ر.ع</span>
+<button type="button" class="w-10 h-10 flex items-center justify-center bg-primary text-white rounded-full hover:bg-primary-container transition-all" data-add-product="peach" data-i18n-aria="add.cart" aria-label="أضف للسلة">
+<span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- 6. Browse Categories -->
+<section class="section-y" id="sweets">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-12 space-y-2">
+<p class="section-eyebrow" data-i18n="sweets.eyebrow">اكتشف</p>
+<h2 class="section-title" data-i18n="sweets.title">مختارات المتجر</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-5 h-auto md:h-[560px] reveal">
+<a href="#cakes" class="bento-tile md:col-span-2 md:row-span-2 min-h-[280px] shadow-soft">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="categoryTiles.signatureCakes" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex flex-col justify-end p-7 md:p-9">
+<h3 class="text-white font-display text-3xl mb-2" data-i18n="bento.cakes.title">كيكاتنا المميزة</h3>
+<p class="text-white/80 mb-4 max-w-sm text-sm" data-i18n="bento.cakes.desc">تحف فنية مصممة خصيصاً لذوقك الرفيع.</p>
+<span class="text-secondary-fixed font-bold uppercase text-[10px] tracking-widest flex items-center gap-2"><span data-i18n="bento.cakes.cta">استكشف المجموعة</span> <span class="material-symbols-outlined flip-icon text-xs">arrow_back</span></span>
+</div>
+</a>
+<a href="#sweets" class="bento-tile md:col-span-2 min-h-[200px] shadow-soft">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="categoryTiles.sweetBoxes" src="images/baklawa-mix-image-600x600.png.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent flex flex-col justify-end p-7">
+<h3 class="text-white font-display text-2xl mb-1" data-i18n="bento.boxes.title">صناديق حلويات فاخرة</h3>
+<span class="text-secondary-fixed font-bold uppercase text-[10px] tracking-widest flex items-center gap-2"><span data-i18n="bento.boxes.cta">تصفح الآن</span> <span class="material-symbols-outlined flip-icon text-xs">arrow_back</span></span>
+</div>
+</a>
+<a href="#flowers" class="bento-tile min-h-[180px] shadow-soft">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="categoryTiles.flowers" src="images/elite-red-roses-gift-bouquet-2-600x600.png.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+<h3 class="text-white font-display text-xl mb-1" data-i18n="bento.flowers.title">لمسات الزهور</h3>
+<span class="text-white/70 text-[11px]" data-i18n="bento.flowers.sub">باقات مسقط الطازجة</span>
+</div>
+</a>
+<a href="#cakes" class="bento-tile min-h-[180px] shadow-soft">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="categoryTiles.creamPuffs" src="images/cream-puff-01-600x600.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+<h3 class="text-white font-display text-xl mb-1" data-i18n="bento.cream.title">كرات الكريمة</h3>
+<span class="text-white/70 text-[11px]" data-i18n="bento.cream.sub">دفعة حرفية يومية</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<!-- 7. Gifts -->
+<section class="section-y bg-white overflow-hidden" id="flowers">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex justify-between items-end mb-12 gap-4">
+<div class="space-y-2">
+<p class="section-eyebrow" data-i18n="gifts.eyebrow">عبر عن مشاعرك</p>
+<h2 class="section-title" data-i18n="gifts.title">هدايا لمن تحب</h2>
+</div>
+<a class="text-primary font-semibold text-sm flex items-center gap-1 hover:underline shrink-0" href="#"><span data-i18n="gifts.more">استكشف المزيد</span> <span class="material-symbols-outlined flip-icon text-sm">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5 reveal">
+<a href="#" class="gift-tile group shadow-soft block">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="gifts.mixedHappiness" src="images/sweet-celebration-pack-600x600.png.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"></div>
+<div class="absolute inset-0 p-7 flex flex-col justify-end text-white">
+<h3 class="font-display text-2xl mb-2" data-i18n="gifts.mixed.title">باقة السعادة المختلطة</h3>
+<p class="text-sm opacity-90 mb-5 max-w-xs" data-i18n="gifts.mixed.desc">مزيج من أرقى الحلويات والزهور الطبيعية.</p>
+<span class="bg-white text-primary px-5 py-2.5 rounded-full font-bold text-sm self-start group-hover:bg-secondary group-hover:text-white transition-all" data-i18n="gifts.order">اطلب الآن</span>
+</div>
+</a>
+<a href="#" class="gift-tile group shadow-soft block">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="gifts.royalBox" src="images/golden-treat-combo-600x600.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"></div>
+<div class="absolute inset-0 p-7 flex flex-col justify-end text-white">
+<h3 class="font-display text-2xl mb-2" data-i18n="gifts.royal.title">صندوق الهدايا الملكي</h3>
+<p class="text-sm opacity-90 mb-5 max-w-xs" data-i18n="gifts.royal.desc">تصميم فاخر يحتوي على تشكيلة إصفهان الخاصة.</p>
+<span class="bg-white text-primary px-5 py-2.5 rounded-full font-bold text-sm self-start group-hover:bg-secondary group-hover:text-white transition-all" data-i18n="gifts.order">اطلب الآن</span>
+</div>
+</a>
+<a href="#" class="gift-tile group shadow-soft block">
+<img class="absolute inset-0 w-full h-full object-cover" data-img="gifts.hospitality" src="images/special-mxied-box-600x600.webp" alt=""/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"></div>
+<div class="absolute inset-0 p-7 flex flex-col justify-end text-white">
+<h3 class="font-display text-2xl mb-2" data-i18n="gifts.hospitality.title">مجموعة الضيافة الراقية</h3>
+<p class="text-sm opacity-90 mb-5 max-w-xs" data-i18n="gifts.hospitality.desc">مثالية للتجمعات العائلية والمناسبات الرسمية.</p>
+<span class="bg-white text-primary px-5 py-2.5 rounded-full font-bold text-sm self-start group-hover:bg-secondary group-hover:text-white transition-all" data-i18n="gifts.order">اطلب الآن</span>
+</div>
+</a>
+</div>
+</div>
+</section>
+
+<!-- 8. Signature Collections -->
+<section class="section-y">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="space-y-2 mb-12">
+<p class="section-eyebrow" data-i18n="collections.eyebrow">إصدارات خاصة</p>
+<h2 class="section-title" data-i18n="collections.title">مجموعاتنا الخاصة</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
+<div class="bg-white rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row items-center gap-8 border border-outline-variant/40 shadow-soft">
+<div class="w-full md:w-1/2 aspect-square rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover" data-img="collections.saffronRose" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp" alt="مجموعة سافران روز" data-i18n-alt="collections.saffron.title"/>
+</div>
+<div class="w-full md:w-1/2 space-y-4 text-center md:text-start">
+<p class="section-eyebrow" data-i18n="collections.limited">إصدار محدود</p>
+<h3 class="font-display text-3xl font-bold text-on-surface" data-i18n="collections.saffron.title">مجموعة سافران روز</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed" data-i18n="collections.saffron.desc">زعفران إيراني فاخر ممزوج بعبير الورد في تشكيلة تأخذك إلى أسواق إصفهان.</p>
+<button type="button" class="bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-primary-container transition-all" data-i18n="collections.browse">تصفح المجموعة</button>
+</div>
+</div>
+<div class="bg-white rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row items-center gap-8 border border-outline-variant/40 shadow-soft">
+<div class="w-full md:w-1/2 aspect-square rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover" data-img="collections.truffleTreasures" src="images/baklawa-mix-image-600x600.png.webp" alt="كنوز الشرق" data-i18n-alt="collections.east.title"/>
+</div>
+<div class="w-full md:w-1/2 space-y-4 text-center md:text-start">
+<p class="section-eyebrow" data-i18n="collections.luxury">الأكثر فخامة</p>
+<h3 class="font-display text-3xl font-bold text-on-surface" data-i18n="collections.east.title">كنوز الشرق</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed" data-i18n="collections.east.desc">بقلاوة، فستق، وعسل — رحلة عبر أرقى الحلويات الشرقية في صندوق واحد.</p>
+<button type="button" class="bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-primary-container transition-all" data-i18n="collections.browse">تصفح المجموعة</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 9. Design Your Cake -->
+<section class="px-margin-mobile md:px-margin-desktop pb-12 md:pb-16 lg:pb-20" id="design">
+<div class="design-band reveal">
+  <div class="design-visual">
+    <img id="design-visual-img" class="design-visual-img" data-img="design.flavor" src="images/lotus-floral-cake-cupcakes-combo-600x600.png.webp" alt=""/>
+    <div class="design-visual-veil" aria-hidden="true"></div>
+    <p class="design-visual-caption" id="design-visual-caption" data-i18n="design.step2.cap">من وصفات إصفهان الفارسية</p>
+  </div>
+  <div class="design-content">
+    <p class="design-eyebrow" data-i18n="design.eyebrow">تجربة مخصّصة</p>
+    <h2 class="design-title" data-i18n="design.title">صمم تحفتك الفنية</h2>
+    <p class="design-lead" data-i18n="design.lead">كل احتفال فريد. خبراؤنا يحوّلون رؤيتك إلى واقع عبر أربع خطوات بسيطة.</p>
+
+    <div class="design-steps" role="tablist" data-i18n-aria="design.stepsAria" aria-label="خطوات التصميم">
+      <button type="button" class="design-step is-active" role="tab" aria-selected="true" data-design-step="0" data-img-key="design.size">
+        <span class="design-step-num">01</span>
+        <span class="material-symbols-outlined design-step-icon" aria-hidden="true">straighten</span>
+        <span class="design-step-copy">
+          <strong data-i18n="design.step1.title">اختر الحجم</strong>
+          <em data-i18n="design.step1.desc">حسب عدد الضيوف</em>
+        </span>
+      </button>
+      <button type="button" class="design-step" role="tab" aria-selected="false" data-design-step="1" data-img-key="design.flavor">
+        <span class="design-step-num">02</span>
+        <span class="material-symbols-outlined design-step-icon" aria-hidden="true">bakery_dining</span>
+        <span class="design-step-copy">
+          <strong data-i18n="design.step2.title">نكهة الكيك</strong>
+          <em data-i18n="design.step2.desc">من وصفات إصفهان</em>
+        </span>
+      </button>
+      <button type="button" class="design-step" role="tab" aria-selected="false" data-design-step="2" data-img-key="design.touch">
+        <span class="design-step-num">03</span>
+        <span class="material-symbols-outlined design-step-icon" aria-hidden="true">auto_awesome</span>
+        <span class="design-step-copy">
+          <strong data-i18n="design.step3.title">لمستك الخاصة</strong>
+          <em data-i18n="design.step3.desc">رسالة وتزيين</em>
+        </span>
+      </button>
+      <button type="button" class="design-step" role="tab" aria-selected="false" data-design-step="3" data-img-key="design.delivery">
+        <span class="design-step-num">04</span>
+        <span class="material-symbols-outlined design-step-icon" aria-hidden="true">local_shipping</span>
+        <span class="design-step-copy">
+          <strong data-i18n="design.step4.title">موعد التوصيل</strong>
+          <em data-i18n="design.step4.desc">الموعد والمنطقة</em>
+        </span>
+      </button>
+    </div>
+
+    <div class="design-trust">
+      <span data-i18n="design.trust1">استشارة مجانية</span>
+      <span data-i18n="design.trust2">تجهيز خلال 48 ساعة</span>
+      <span data-i18n="design.trust3">توصيل مسقط</span>
+    </div>
+
+    <div class="design-cta">
+      <button type="button" class="design-cta-primary" id="design-open-wizard" data-i18n="design.cta">ابدأ التصميم الآن</button>
+      <a href="https://wa.me/" class="design-cta-secondary" target="_blank" rel="noopener" data-i18n="design.ctaWa">تحدث مع خبير</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Design wizard modal -->
+<div class="design-wizard" id="design-wizard" hidden>
+  <div class="dw-backdrop" data-dw-close></div>
+  <div class="dw-dialog" role="dialog" aria-modal="true" aria-labelledby="dw-title">
+    <button type="button" class="dw-close" data-dw-close data-i18n-aria="modal.close" aria-label="إغلاق">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <div class="dw-progress" aria-hidden="true">
+      <span class="dw-progress-bar" id="dw-progress-bar"></span>
+    </div>
+    <p class="dw-kicker" id="dw-kicker">01 / 04</p>
+    <h3 class="dw-title" id="dw-title" data-i18n="design.wiz.title">صمم كيكتك</h3>
+    <p class="dw-sub" id="dw-sub" data-i18n="design.wiz.sub1">اختر الحجم المناسب لمناسبتك</p>
+
+    <div class="dw-pane is-active" data-dw-pane="0">
+      <div class="dw-options" data-dw-group="size">
+        <button type="button" class="dw-option is-active" data-value="6"><strong data-i18n="design.wiz.size6">٦ أشخاص</strong><span data-i18n="design.wiz.size6h">مناسب للتجمعات الصغيرة</span></button>
+        <button type="button" class="dw-option" data-value="12"><strong data-i18n="design.wiz.size12">١٢ شخصاً</strong><span data-i18n="design.wiz.size12h">الأكثر طلباً</span></button>
+        <button type="button" class="dw-option" data-value="20"><strong data-i18n="design.wiz.size20">٢٠ شخصاً</strong><span data-i18n="design.wiz.size20h">للمناسبات الكبيرة</span></button>
+      </div>
+    </div>
+    <div class="dw-pane" data-dw-pane="1" hidden>
+      <div class="dw-options" data-dw-group="flavor">
+        <button type="button" class="dw-option is-active" data-value="saffron"><strong data-i18n="design.wiz.flav1">ورد وزعفران</strong><span data-i18n="design.wiz.flav1h">توقيع إصفهان</span></button>
+        <button type="button" class="dw-option" data-value="pistachio"><strong data-i18n="design.wiz.flav2">فستق حلبي</strong><span data-i18n="design.wiz.flav2h">غني ومقرمش</span></button>
+        <button type="button" class="dw-option" data-value="peach"><strong data-i18n="design.wiz.flav3">خوخ طازج</strong><span data-i18n="design.wiz.flav3h">خفيف وأنيق</span></button>
+      </div>
+    </div>
+    <div class="dw-pane" data-dw-pane="2" hidden>
+      <div class="dw-options" data-dw-group="touch">
+        <button type="button" class="dw-option is-active" data-value="message"><strong data-i18n="design.wiz.touch1">رسالة مكتوبة</strong><span data-i18n="design.wiz.touch1h">على سطح الكيكة</span></button>
+        <button type="button" class="dw-option" data-value="flowers"><strong data-i18n="design.wiz.touch2">ورد طازج</strong><span data-i18n="design.wiz.touch2h">تزيين طبيعي</span></button>
+        <button type="button" class="dw-option" data-value="gold"><strong data-i18n="design.wiz.touch3">لمسة ذهبية</strong><span data-i18n="design.wiz.touch3h">ورق ذهب صالح للأكل</span></button>
+      </div>
+      <label class="dw-field">
+        <span data-i18n="design.wiz.message">نص الرسالة (اختياري)</span>
+        <input type="text" id="dw-message" data-i18n-placeholder="modal.messagePh" placeholder="مثال: عيد ميلاد سعيد يا نور"/>
+      </label>
+    </div>
+    <div class="dw-pane" data-dw-pane="3" hidden>
+      <div class="dw-options" data-dw-group="when">
+        <button type="button" class="dw-option is-active" data-value="48"><strong data-i18n="design.wiz.when1">خلال 48 ساعة</strong><span data-i18n="design.wiz.when1h">الأسرع المتاح</span></button>
+        <button type="button" class="dw-option" data-value="week"><strong data-i18n="design.wiz.when2">هذا الأسبوع</strong><span data-i18n="design.wiz.when2h">مرونة في الموعد</span></button>
+        <button type="button" class="dw-option" data-value="event"><strong data-i18n="design.wiz.when3">ليوم المناسبة</strong><span data-i18n="design.wiz.when3h">نحدد التاريخ لاحقاً</span></button>
+      </div>
+      <p class="dw-note" data-i18n="design.wiz.note">بعد الإرسال يتواصل معك فريق إصفهان لتأكيد التفاصيل والتسعير.</p>
+    </div>
+
+    <div class="dw-footer">
+      <button type="button" class="dw-btn dw-btn-ghost" id="dw-prev" data-i18n="design.wiz.back" hidden>رجوع</button>
+      <button type="button" class="dw-btn dw-btn-primary" id="dw-next" data-i18n="design.wiz.next">التالي</button>
+      <button type="button" class="dw-btn dw-btn-primary" id="dw-submit" data-i18n="design.wiz.submit" hidden>إرسال الطلب</button>
+    </div>
+  </div>
+</div>
+
+<!-- 10. Legacy -->
+<section class="section-y bg-white">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center reveal">
+<div class="relative rounded-[2.5rem] overflow-hidden aspect-[4/5] shadow-soft">
+<img class="w-full h-full object-cover" data-img="legacy" src="images/baklawa-mix-image-600x600.png.webp" alt="تراث إصفهان" data-i18n-alt="legacy.alt"/>
+</div>
+<div class="space-y-6">
+<p class="section-eyebrow" data-i18n="legacy.eyebrow">الرحلة</p>
+<h2 class="section-title" data-i18n="legacy.title">من إصفهان إلى مسقط</h2>
+<p class="text-body-md text-on-surface-variant leading-relaxed" data-i18n="legacy.p1">وُلدت إصفهان من رؤية واحدة: الحفاظ على وصفات الحلويات الفارسية العريقة، مع الاحتفاء بمكونات عُمان النبيلة. من أسواق إصفهان التاريخية إلى قلب مسقط.</p>
+<p class="text-body-md text-on-surface-variant leading-relaxed" data-i18n="legacy.p2">كل قطعة نخبزها جسر بين ثقافتين — زعفران وماء ورد وعسل نقي، نعدّها لكم بإتقان.</p>
+<div class="pt-2">
+<button type="button" class="border-2 border-primary text-primary px-10 py-3.5 rounded-full font-bold hover:bg-primary hover:text-white transition-all" data-i18n="legacy.cta">اقرأ قصتنا</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 11. Reviews -->
+<section class="section-y reviews-section border-t border-outline-variant/40" id="reviews">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop reveal">
+  <div class="reviews-head text-center">
+    <p class="section-eyebrow mb-3" data-i18n="reviews.eyebrow">آراء الضيوف</p>
+    <h2 class="section-title" data-i18n="reviews.title">تجربة ضيوفنا</h2>
+  </div>
+
+  <div class="reviews-carousel" id="reviews-carousel">
+    <div class="reviews-viewport" id="reviews-viewport">
+      <div class="reviews-track" id="reviews-track">
+        <article class="review-slide is-active" data-review="0">
+          <div class="review-stars" aria-hidden="true">
+            <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="reviews.q1">«الاهتمام بالتفاصيل لا يُضاهى في مسقط. لم تكن كيكة زفافنا مجرد تحلية، بل قطعة فنية يتحدث عنها الناس بعد شهور.»</blockquote>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">ف</span>
+            <div>
+              <p class="review-name" data-i18n="reviews.n1">فاطمة السعيد</p>
+              <p class="review-meta" data-i18n="reviews.m1">مسقط، عُمان · كيكة زفاف</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-slide" data-review="1" hidden>
+          <div class="review-stars" aria-hidden="true">
+            <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="reviews.q2">«طلبنا صندوق بقلاوة ملكية مع باقة ورد — وصل خلال نصف ساعة بمظهر يليق بهدية دبلوماسية. الذوق والفخامة في كل تفصيلة.»</blockquote>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">خ</span>
+            <div>
+              <p class="review-name" data-i18n="reviews.n2">خالد الحارثي</p>
+              <p class="review-meta" data-i18n="reviews.m2">السيب · هدية ضيافة</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-slide" data-review="2" hidden>
+          <div class="review-stars" aria-hidden="true">
+            <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="reviews.q3">«صممت كيكتهم حسب طلبي حرفياً — الزعفران وماء الورد كما وصفتُ. خدمة راقية وردّ سريع على واتساب.»</blockquote>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">م</span>
+            <div>
+              <p class="review-name" data-i18n="reviews.n3">مريم البلوشي</p>
+              <p class="review-meta" data-i18n="reviews.m3">الخوض · كيك مخصّص</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-slide" data-review="3" hidden>
+          <div class="review-stars" aria-hidden="true">
+            <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="reviews.q4">«كرات الكريمة طازجة بشكل استثنائي، والتغليف يشعرُك أنك تشتري من دار حلويات أوروبية في قلب مسقط.»</blockquote>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">س</span>
+            <div>
+              <p class="review-name" data-i18n="reviews.n4">سارة اليحيائي</p>
+              <p class="review-meta" data-i18n="reviews.m4">مسقط · حلويات يومية</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-slide" data-review="4" hidden>
+          <div class="review-stars" aria-hidden="true">
+            <span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span><span class="material-symbols-outlined">star</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="reviews.q5">«لعيد الأم طلبنا كيك وزهور معاً — التنسيق كان متناسقاً والأزهار نضرة. إصفهان تفهم معنى الهدية.»</blockquote>
+          <div class="review-author">
+            <span class="review-avatar" aria-hidden="true">ع</span>
+            <div>
+              <p class="review-name" data-i18n="reviews.n5">عبدالله الراشدي</p>
+              <p class="review-meta" data-i18n="reviews.m5">بوشر · كيك وزهور</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="reviews-controls">
+      <button type="button" class="reviews-nav reviews-nav-prev" id="reviews-prev" aria-label="السابق">
+        <span class="material-symbols-outlined flip-icon">chevron_right</span>
+      </button>
+      <div class="reviews-dots" id="reviews-dots" role="tablist" aria-label="Reviews"></div>
+      <button type="button" class="reviews-nav reviews-nav-next" id="reviews-next" aria-label="التالي">
+        <span class="material-symbols-outlined flip-icon">chevron_left</span>
+      </button>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 12. Footer -->
+<footer class="bg-primary text-white pt-16 md:pt-20 pb-10">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-5">
+<img alt="إصفهان" class="h-11 w-auto object-contain brightness-0 invert" data-img="logoFooter" src="images/logo.png"/>
+<p class="opacity-70 text-sm leading-relaxed max-w-xs" data-i18n="footer.blurb">حلويات فاخرة، كيكات مناسبات، وتنسيقات زهور — حرفية فارسية بضيافة عُمانية منذ عقود.</p>
+</div>
+<div class="space-y-5">
+<h4 class="font-bold tracking-widest text-[10px] text-secondary-fixed uppercase" data-i18n="footer.quick">روابط سريعة</h4>
+<ul class="space-y-3 text-sm opacity-85">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#cakes" data-i18n="footer.link.menu">قائمتنا</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#categories" data-i18n="footer.link.cats">أقسام المتجر</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#flowers" data-i18n="footer.link.gifts">الهدايا والزهور</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#design" data-i18n="nav.design">صمم كيكتك</a></li>
+</ul>
+</div>
+<div class="space-y-5">
+<h4 class="font-bold tracking-widest text-[10px] text-secondary-fixed uppercase" data-i18n="footer.support">خدمة العملاء</h4>
+<ul class="space-y-3 text-sm opacity-85">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#" data-i18n="footer.track">تتبع الطلب</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#" data-i18n="footer.delivery">مناطق التوصيل</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#" data-i18n="footer.privacy">سياسة الخصوصية</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#" data-i18n="footer.terms">شروط الخدمة</a></li>
+</ul>
+</div>
+<div class="space-y-5">
+<h4 class="font-bold tracking-widest text-[10px] text-secondary-fixed uppercase" data-i18n="footer.newsletter">النشرة الخاصة</h4>
+<p class="opacity-70 text-sm" data-i18n="footer.newsletterHint">انضم لقائمتنا للمجموعات الموسمية والفعاليات الحصرية.</p>
+<div class="footer-newsletter mt-2">
+<input class="footer-newsletter-input" placeholder="البريد الإلكتروني" type="email" autocomplete="email" data-i18n-placeholder="footer.emailPh" data-i18n-aria="footer.emailPh" aria-label="البريد الإلكتروني"/>
+<button type="button" class="footer-newsletter-btn" data-i18n="footer.join">انضم</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-14 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-3 text-xs">
+<p class="opacity-60" data-i18n="footer.copy">© 2026 حلويات إصفهان. جميع الحقوق محفوظة.</p>
+<a class="footer-credit" href="https://wa.me/96890609379" target="_blank" rel="noopener" data-i18n="footer.credit" data-i18n-aria="footer.creditAria" aria-label="تواصل مع م/ محمد عبده عبر واتساب">إعداد م/ محمد عبده</a>
+<span class="flex items-center gap-1 opacity-60"><span class="material-symbols-outlined text-sm">location_on</span> <span data-i18n="footer.location">مسقط، عُمان</span></span>
+</div>
+</footer>
+
+<!-- Search overlay -->
+<div class="search-overlay" id="search-overlay" hidden>
+  <div class="search-backdrop" id="search-backdrop"></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="search-panel-inner">
+      <div class="search-sheet-handle" aria-hidden="true"></div>
+      <div class="search-head">
+        <span class="material-symbols-outlined" aria-hidden="true">search</span>
+        <input id="search-input" type="search" autocomplete="off" enterkeyhint="search" data-i18n-placeholder="search.placeholder" placeholder="كيك، حلويات، زهور، هدايا…" aria-labelledby="search-title"/>
+        <button type="button" class="search-close" id="search-close" data-i18n-aria="nav.close" aria-label="إغلاق">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <p class="search-label" id="search-title" data-i18n="search.popular">الأكثر بحثاً</p>
+      <div class="search-chips" id="search-popular"></div>
+      <p class="search-hint" id="search-hint" data-i18n="search.hint">ابدئي بالكتابة لعرض المنتجات</p>
+      <div id="search-results" hidden></div>
+    </div>
+  </div>
+</div>
+
+<!-- Product configure modal -->
+<div class="product-modal" id="product-modal" hidden>
+  <div class="pm-backdrop"></div>
+  <div class="pm-dialog" role="dialog" aria-modal="true">
+    <button type="button" class="pm-close" data-pm-close data-i18n-aria="modal.close" aria-label="إغلاق">
+      <span class="material-symbols-outlined">close</span>
+    </button>
+    <div class="pm-media">
+      <img data-pm-img src="" alt=""/>
+    </div>
+    <div class="pm-body">
+      <div>
+        <h3 class="pm-name" data-pm-name></h3>
+        <p class="pm-desc" data-pm-desc></p>
+      </div>
+      <div>
+        <div class="pm-label"><span data-i18n="modal.size">الحجم</span><em data-i18n="modal.required">مطلوب</em></div>
+        <div class="pm-chips" data-pm-sizes></div>
+      </div>
+      <div>
+        <div class="pm-label"><span data-i18n="modal.addons">إضافات</span></div>
+        <div data-pm-addons></div>
+      </div>
+      <div class="pm-message" data-pm-message-wrap>
+        <div class="pm-label"><span data-i18n="modal.message">رسالة على الكيكة</span><em data-i18n="modal.optional">اختياري</em></div>
+        <input type="text" data-pm-message data-i18n-placeholder="modal.messagePh" placeholder="مثال: عيد ميلاد سعيد يا نور"/>
+      </div>
+      <div class="pm-footer">
+        <div class="pm-qty" data-i18n-aria="modal.qty" aria-label="الكمية">
+          <button type="button" data-pm-qty-minus data-i18n-aria="modal.qtyDec" aria-label="إنقاص الكمية">−</button>
+          <span data-pm-qty>1</span>
+          <button type="button" data-pm-qty-plus data-i18n-aria="modal.qtyInc" aria-label="زيادة الكمية">+</button>
+        </div>
+        <div class="pm-total">
+          <span data-i18n="modal.total">الإجمالي</span>
+          <strong data-pm-total>0.000 ر.ع</strong>
+        </div>
+        <button type="button" class="pm-add" data-pm-add data-i18n="modal.add">أضف إلى السلة</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="shop-toast" id="shop-toast" role="status" aria-live="polite" hidden>
+  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+  <span class="shop-toast-text"></span>
+</div>
+
+<!-- Mobile bottom tab bar (hidden on lg+) -->
+<nav class="mobile-tabbar" id="mobile-tabbar" data-i18n-aria="tab.nav" aria-label="التنقل الرئيسي">
+  <a href="#top" class="mobile-tab is-active" data-tab="home">
+    <span class="material-symbols-outlined" aria-hidden="true">home</span>
+    <span class="mobile-tab-label" data-i18n="tab.home">الرئيسية</span>
+  </a>
+  <a href="#categories" class="mobile-tab" data-tab="shop">
+    <span class="material-symbols-outlined" aria-hidden="true">storefront</span>
+    <span class="mobile-tab-label" data-i18n="tab.shop">تسوّق</span>
+  </a>
+  <button type="button" class="mobile-tab" id="mobile-cart-toggle" data-tab="cart" data-i18n-aria="nav.cart" aria-label="سلة التسوق" aria-expanded="false">
+    <span class="mobile-tab-icon-wrap">
+      <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+      <span class="bag-count mobile-tab-badge is-empty">0</span>
+    </span>
+    <span class="mobile-tab-label" data-i18n="tab.cart">السلة</span>
+  </button>
+  <button type="button" class="mobile-tab" id="mobile-account-toggle" data-tab="account" data-i18n-aria="nav.account" aria-label="الحساب" aria-expanded="false">
+    <span class="material-symbols-outlined" aria-hidden="true">person</span>
+    <span class="mobile-tab-label" data-i18n="tab.account">حسابي</span>
+  </button>
+</nav>
+
+<!-- Floating assistants: chat + WhatsApp (Intercom-style) -->
+<div class="floating-actions" id="floating-actions">
+  <!-- Proactive greeting bubble -->
+  <div class="chat-greeting" id="chat-greeting" role="status" aria-live="polite" hidden>
+    <button type="button" class="chat-greeting-close" id="chat-greeting-close" data-i18n-aria="nav.close" aria-label="إغلاق">
+      <span class="material-symbols-outlined text-[16px]">close</span>
+    </button>
+    <button type="button" class="chat-greeting-body" id="chat-greeting-open">
+      <span class="chat-greeting-avatar" aria-hidden="true">
+        <span class="material-symbols-outlined text-[20px]">support_agent</span>
+      </span>
+      <span class="chat-greeting-text">
+        <strong data-i18n="chat.greetTitle">مرحباً بك في إصفهان</strong>
+        <span data-i18n="chat.greetBody">هل تبحثين عن كيكة مناسبة، هدية، أو باقة زهور؟ يسعدنا مساعدتك.</span>
+      </span>
+    </button>
+  </div>
+
+  <!-- Chat panel -->
+  <div class="chat-panel" id="ai-chat-popup" role="dialog" aria-modal="true" aria-labelledby="chat-title" hidden>
+    <div class="chat-panel-header">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="chat-panel-avatar">
+          <span class="material-symbols-outlined">support_agent</span>
+        </div>
+        <div class="min-w-0">
+          <p class="font-bold text-sm" id="chat-title" data-i18n="chat.title">مساعد إصفهان</p>
+          <p class="text-[11px] opacity-75 flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block"></span>
+            <span data-i18n="chat.status">عادةً نرد خلال دقائق</span>
+          </p>
+        </div>
+      </div>
+      <button type="button" class="chat-panel-close" onclick="toggleChat(false)" data-i18n-aria="chat.close" aria-label="إغلاق المحادثة">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <div class="chat-panel-messages scrollbar-hide" id="chat-messages">
+      <div class="chat-msg chat-msg-bot" data-i18n="chat.welcome">
+        أهلاً بك. أنا هنا لمساعدتك في اختيار الكيك، الحلويات، أو تنسيق هدية لمناسبتك.
+      </div>
+      <div class="chat-quick-replies" id="chat-quick-replies">
+        <button type="button" data-i18n="chat.q1" data-i18n-reply="chat.q1.reply" data-reply="أريد كيكة لمناسبة خاصة">كيكة لمناسبة</button>
+        <button type="button" data-i18n="chat.q2" data-i18n-reply="chat.q2.reply" data-reply="أبحث عن باقة زهور وهدايا">زهور وهدايا</button>
+        <button type="button" data-i18n="chat.q3" data-i18n-reply="chat.q3.reply" data-reply="ما مناطق التوصيل؟">مناطق التوصيل</button>
+      </div>
+    </div>
+    <form class="chat-panel-input" id="chat-form" autocomplete="off">
+      <input id="chat-input" type="text" placeholder="اكتبي رسالتك..." aria-label="رسالة المحادثة" data-i18n-placeholder="chat.inputPh" data-i18n-aria="chat.inputAria"/>
+      <button type="submit" class="chat-send-btn" data-i18n-aria="chat.send" aria-label="إرسال">
+        <span class="material-symbols-outlined flip-icon" aria-hidden="true">send</span>
+      </button>
+    </form>
+  </div>
+
+  <div class="floating-stack">
+    <button type="button" class="assist-btn" id="chat-launcher" onclick="toggleChat()" data-i18n-aria="chat.open" aria-label="فتح محادثة المساعدة" aria-expanded="false" aria-controls="ai-chat-popup">
+      <span class="material-symbols-outlined text-[26px] chat-launcher-icon-open">chat</span>
+      <span class="material-symbols-outlined text-[26px] chat-launcher-icon-close">close</span>
+    </button>
+    <a href="https://wa.me/" class="wa-btn" data-i18n-aria="chat.whatsapp" aria-label="تواصل عبر واتساب" target="_blank" rel="noopener">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+    </a>
+  </div>
+</div>
+
+<script>
+(function () {
+  const header = document.getElementById('site-header');
+  const floating = document.getElementById('floating-actions');
+  const drawer = document.getElementById('mobile-drawer');
+  const panel = document.getElementById('ai-chat-popup');
+  const launcher = document.getElementById('chat-launcher');
+  const greeting = document.getElementById('chat-greeting');
+  const messages = document.getElementById('chat-messages');
+  const form = document.getElementById('chat-form');
+  const input = document.getElementById('chat-input');
+  const GREET_KEY = 'isfahan_chat_greet_v2';
+
+  /* Reset old dismiss flag from previous buggy version */
+  try { localStorage.removeItem('isfahan_chat_greet_dismissed'); } catch (e) {}
+
+  function onScroll() {
+    header.classList.toggle('is-scrolled', (window.scrollY || 0) > 48);
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  window.toggleMenu = function toggleMenu() {
+    const open = drawer.classList.toggle('is-open');
+    drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+
+  function hideGreeting(persist) {
+    greeting.classList.remove('is-open');
+    setTimeout(function () {
+      greeting.hidden = true;
+    }, 280);
+    if (persist) {
+      try { sessionStorage.setItem(GREET_KEY, '1'); } catch (e) {}
+    }
+  }
+
+  function showGreeting() {
+    try {
+      if (sessionStorage.getItem(GREET_KEY) === '1') return;
+    } catch (e) {}
+    if (panel.classList.contains('is-open')) return;
+    greeting.hidden = false;
+    requestAnimationFrame(function () {
+      greeting.classList.add('is-open');
+    });
+  }
+
+  /* Keep greeting off category peek (left side in RTL) */
+  const categoriesSection = document.getElementById('categories');
+  if (categoriesSection && 'IntersectionObserver' in window) {
+    const catWatch = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting && entry.intersectionRatio > 0.35) {
+            if (greeting.classList.contains('is-open') || !greeting.hidden) {
+              hideGreeting(false);
+            }
+          }
+        });
+      },
+      { threshold: [0.35, 0.55] }
+    );
+    catWatch.observe(categoriesSection);
+  }
+
+  window.toggleChat = function toggleChat(force) {
+    const willOpen = typeof force === 'boolean' ? force : !panel.classList.contains('is-open');
+    if (willOpen) {
+      hideGreeting(false);
+      panel.hidden = false;
+      requestAnimationFrame(function () {
+        panel.classList.add('is-open');
+      });
+      launcher.classList.add('is-open');
+      launcher.setAttribute('aria-expanded', 'true');
+      setTimeout(function () { input && input.focus(); }, 320);
+    } else {
+      panel.classList.remove('is-open');
+      launcher.classList.remove('is-open');
+      launcher.setAttribute('aria-expanded', 'false');
+      setTimeout(function () {
+        panel.hidden = true;
+      }, 280);
+    }
+  };
+
+  function appendMsg(text, who) {
+    const el = document.createElement('div');
+    el.className = 'chat-msg chat-msg-' + who;
+    el.textContent = text;
+    const quick = document.getElementById('chat-quick-replies');
+    if (quick) quick.remove();
+    messages.appendChild(el);
+    messages.scrollTop = messages.scrollHeight;
+  }
+
+  function ct(key) {
+    return window.IsfahanLang ? window.IsfahanLang.t(key) : key;
+  }
+
+  function botReply(userText) {
+    var reply = ct('chat.bot.default');
+    if (/كيك|مناسب|cake|occasion/i.test(userText)) {
+      reply = ct('chat.bot.cake');
+    } else if (/زهر|هدي|flower|gift/i.test(userText)) {
+      reply = ct('chat.bot.flowers');
+    } else if (/توصيل|منطق|deliver|area|zone/i.test(userText)) {
+      reply = ct('chat.bot.delivery');
+    }
+    setTimeout(function () {
+      appendMsg(reply, 'bot');
+    }, 550);
+  }
+
+  document.getElementById('chat-greeting-close').addEventListener('click', function (e) {
+    e.stopPropagation();
+    hideGreeting(true);
+  });
+  document.getElementById('chat-greeting-open').addEventListener('click', function () {
+    toggleChat(true);
+  });
+
+  document.querySelectorAll('#chat-quick-replies button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var replyKey = btn.getAttribute('data-i18n-reply');
+      var text = replyKey ? ct(replyKey) : (btn.getAttribute('data-reply') || btn.textContent);
+      appendMsg(text, 'user');
+      botReply(text);
+    });
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var text = (input.value || '').trim();
+    if (!text) return;
+    appendMsg(text, 'user');
+    input.value = '';
+    botReply(text);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && panel.classList.contains('is-open')) toggleChat(false);
+  });
+
+  /* Greeting after short dwell — Intercom-style, not on first paint */
+  setTimeout(showGreeting, 2500);
+
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+  );
+
+  document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+  /* Categories carousel — peek, fade edge, RTL arrows, one soft hint */
+  (function initCategoriesCarousel() {
+    const rail = document.getElementById('categories-rail');
+    const prev = document.getElementById('cat-prev');
+    const next = document.getElementById('cat-next');
+    const shell = document.querySelector('.categories-carousel');
+    if (!rail || !prev || !next || !shell) return;
+
+    function isRtl() {
+      return document.documentElement.getAttribute('dir') !== 'ltr';
+    }
+
+    function step() {
+      const item = rail.querySelector('.occasion-item');
+      if (!item) return 200;
+      const styles = getComputedStyle(rail);
+      const gap = parseFloat(styles.columnGap || styles.gap) || 16;
+      return item.getBoundingClientRect().width + gap;
+    }
+
+    function scrollMetrics() {
+      const items = rail.querySelectorAll('.occasion-item');
+      if (!items.length) return { atStart: true, atEnd: true };
+      const railRect = rail.getBoundingClientRect();
+      const first = items[0].getBoundingClientRect();
+      const last = items[items.length - 1].getBoundingClientRect();
+      const edge = 48;
+      if (isRtl()) {
+        return {
+          /* first near the right (start), allowing section padding */
+          atStart: first.right >= railRect.right - edge,
+          /* last must be ON-SCREEN and near the left (end) */
+          atEnd: last.left <= railRect.left + edge && last.right > railRect.left + 8
+        };
+      }
+      return {
+        atStart: first.left <= railRect.left + edge,
+        atEnd: last.right >= railRect.right - edge && last.left < railRect.right - 8
+      };
+    }
+
+    function updateNav() {
+      const { atStart, atEnd } = scrollMetrics();
+      prev.disabled = atStart;
+      next.disabled = atEnd;
+      shell.classList.toggle('is-at-end', atEnd);
+      shell.classList.toggle('is-at-start', atStart);
+    }
+
+    function scrollByDir(dir) {
+      /* dir: 1 = forward (next items), -1 = back */
+      const delta = step() * (isRtl() ? -dir : dir);
+      rail.scrollBy({ left: delta, behavior: 'smooth' });
+    }
+
+    prev.addEventListener('click', function () { scrollByDir(-1); });
+    next.addEventListener('click', function () { scrollByDir(1); });
+    rail.addEventListener('scroll', updateNav, { passive: true });
+    window.addEventListener('resize', updateNav);
+    updateNav();
+
+    /* Pointer drag — mouse/pen grab-to-scroll (touch keeps native pan) */
+    (function initDragScroll() {
+      var active = false;
+      var moved = false;
+      var startX = 0;
+      var startScroll = 0;
+      var pointerId = null;
+
+      rail.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'touch') return;
+        if (e.button !== 0) return;
+        active = true;
+        moved = false;
+        pointerId = e.pointerId;
+        startX = e.clientX;
+        startScroll = rail.scrollLeft;
+        rail.classList.add('is-dragging');
+        try { rail.setPointerCapture(e.pointerId); } catch (err) {}
+      });
+
+      rail.addEventListener('pointermove', function (e) {
+        if (!active || e.pointerId !== pointerId) return;
+        var dx = e.clientX - startX;
+        if (Math.abs(dx) > 3) moved = true;
+        rail.scrollLeft = startScroll - dx;
+        updateNav();
+      });
+
+      function endDrag(e) {
+        if (!active) return;
+        if (e && pointerId != null && e.pointerId !== pointerId) return;
+        active = false;
+        pointerId = null;
+        rail.classList.remove('is-dragging');
+        updateNav();
+      }
+
+      rail.addEventListener('pointerup', endDrag);
+      rail.addEventListener('pointercancel', endDrag);
+      rail.addEventListener('lostpointercapture', endDrag);
+
+      /* Don’t follow link if this was a drag */
+      rail.addEventListener('click', function (e) {
+        if (!moved) return;
+        e.preventDefault();
+        e.stopPropagation();
+        moved = false;
+      }, true);
+    })();
+
+    /* One gentle teach-motion: nudge then settle — once per session */
+    try {
+      if (!sessionStorage.getItem('isfahan_cat_peek')) {
+        sessionStorage.setItem('isfahan_cat_peek', '1');
+        next.classList.add('is-hinting');
+        setTimeout(function () {
+          const nudge = Math.min(36, step() * 0.28);
+          rail.scrollBy({ left: isRtl() ? -nudge : nudge, behavior: 'smooth' });
+          setTimeout(function () {
+            rail.scrollBy({ left: isRtl() ? nudge : -nudge, behavior: 'smooth' });
+            next.classList.remove('is-hinting');
+            updateNav();
+          }, 700);
+        }, 900);
+      }
+    } catch (e) {}
+  })();
+})();
+</script>
+</body>
+</html>
